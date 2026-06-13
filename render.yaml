@@ -1,0 +1,10 @@
+
+services:
+  - type: static
+    name: dharmik-portfolio
+    env: static
+    buildCommand: "npm install && npm run build"
+    publishPath: "dist"
+    envVars:
+      - key: API_KEY
+        sync: false
